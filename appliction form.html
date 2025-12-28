@@ -1,0 +1,39 @@
+<link href="styles.css" rel="stylesheet">
+<div class="container">
+  <form>
+    <!-- Full Name -->
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <!-- Job Position -->
+    <label for="position">Job Position:</label>
+    <select id="position" required>
+      <option value="">Select a position</option>
+      <option value="developer">Developer</option>
+      <option value="designer">Designer</option>
+      <option value="manager">Manager</option>
+    </select>
+
+    <!-- Availability (Radio Group) -->
+    <fieldset class="radio-group">
+      <legend>Availability:</legend>
+
+      <input type="radio" id="full-time" name="availability" value="full-time">
+      <label for="full-time">Full-Time</label>
+
+      <input type="radio" id="part-time" name="availability" value="part-time">
+      <label for="part-time">Part-Time</label>
+    </fieldset>
+
+    <!-- Message -->
+    <label for="message">Message:</label>
+    <textarea id="message" required></textarea>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit</button>
+  </form>
+</div>
